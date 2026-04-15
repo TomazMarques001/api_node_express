@@ -1,0 +1,1 @@
+console.log("se fala que ama eu tomentindo amem");
